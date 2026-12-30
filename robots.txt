@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /data/
+Allow: /data/materiales.json
+Allow: /data/portafolio.json
+Disallow: /.github/
+
+Sitemap: https://torno.eubri.mx/sitemap.xml

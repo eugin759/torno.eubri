@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Máquinas del taller",
+    "descripcion": "Torneado convencional y CNC para piezas individuales y lotes de producción.",
+    "tipo": "imagen",
+    "medio": null
+  },
+  {
+    "titulo": "Piezas terminadas",
+    "descripcion": "Flechas, bujes, roscas especiales y componentes que requieren reparación o reconstrucción.",
+    "tipo": "imagen",
+    "medio": null
+  },
+  {
+    "titulo": "Procesos de fabricación",
+    "descripcion": "Fabricación a partir de un plano, un boceto o una muestra física.",
+    "tipo": "video",
+    "medio": null
+  }
+]

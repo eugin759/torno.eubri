@@ -1,0 +1,207 @@
+[
+  {
+    "id": "carbono",
+    "nombre": "Acero al carbón",
+    "descripcion": "Para flechas, pernos y separadores, compara la resistencia que requiere el montaje con la facilidad de soldar o tornear la pieza.",
+    "norma": "SAE / AISI",
+    "grados": [
+      {
+        "grado": "1018",
+        "propiedad": "Bajo carbono y buena soldabilidad.",
+        "uso": "Soportes soldados, separadores y pernos."
+      },
+      {
+        "grado": "1045",
+        "propiedad": "Carbono medio. Admite endurecimiento por tratamiento térmico.",
+        "uso": "Flechas, ejes, pasadores y rodillos."
+      },
+      {
+        "grado": "1215",
+        "propiedad": "Acero de corte libre. El azufre y el fósforo favorecen la formación de viruta corta.",
+        "uso": "Espaciadores y piezas torneadas en serie."
+      }
+    ],
+    "considerar": "Indica si habrá soldadura, chaveteros o zonas endurecidas.",
+    "imagen": null
+  },
+  {
+    "id": "aleados",
+    "nombre": "Aceros aleados",
+    "descripcion": "Para ejes que transmiten par o reciben golpes, la condición de entrega y el tratamiento térmico influyen en el resultado.",
+    "norma": "SAE / AISI",
+    "grados": [
+      {
+        "grado": "4140",
+        "propiedad": "Cromo y molibdeno. Combina resistencia y tenacidad después del temple y revenido.",
+        "uso": "Flechas de transmisión, espárragos y engranes."
+      },
+      {
+        "grado": "4340",
+        "propiedad": "Níquel, cromo y molibdeno. Alta templabilidad incluso en secciones gruesas.",
+        "uso": "Ejes de carga elevada, cigüeñales y pernos de gran sección."
+      }
+    ],
+    "considerar": "Comparte la dureza requerida y si el maquinado va antes o después del tratamiento.",
+    "imagen": null
+  },
+  {
+    "id": "inoxidable",
+    "nombre": "Acero inoxidable",
+    "descripcion": "El ambiente, la limpieza y la soldadura orientan la selección. Los grados 201, 304 y 316 son austeníticos. El 430 pertenece a la familia ferrítica.",
+    "norma": "AISI / UNS",
+    "grados": [
+      {
+        "grado": "201 · S20100",
+        "propiedad": "Menos níquel y más manganeso que el 304. Se endurece al deformarse en frío.",
+        "uso": "Herrajes y componentes interiores con exposición moderada."
+      },
+      {
+        "grado": "304 · S30400",
+        "propiedad": "Buena resistencia a la corrosión general y facilidad de conformado.",
+        "uso": "Rodillos, casquillos y componentes de equipos de proceso."
+      },
+      {
+        "grado": "304L · S30403",
+        "propiedad": "Bajo carbono. Reduce la susceptibilidad a corrosión intergranular tras soldar.",
+        "uso": "Conexiones y bridas de conjuntos soldados."
+      },
+      {
+        "grado": "316 · S31600",
+        "propiedad": "El molibdeno mejora la resistencia a picaduras frente al 304 en presencia de cloruros.",
+        "uso": "Vástagos, conexiones y componentes de bombas."
+      },
+      {
+        "grado": "316L · S31603",
+        "propiedad": "Combina molibdeno con bajo carbono para aplicaciones con soldadura.",
+        "uso": "Accesorios soldados y tuberías de proceso."
+      },
+      {
+        "grado": "430 · S43000",
+        "propiedad": "Ferrítico y magnético. Adecuado para ambientes poco agresivos.",
+        "uso": "Embellecedores, carcasas y componentes de electrodomésticos."
+      }
+    ],
+    "considerar": "Detalla los líquidos de contacto, temperatura, frecuencia de lavado y acabado requerido.",
+    "imagen": null
+  },
+  {
+    "id": "bronce",
+    "nombre": "Bronce",
+    "descripcion": "En un buje, el desgaste depende tanto del material como del estado de la flecha, la carga y el lubricante.",
+    "norma": "UNS",
+    "grados": [
+      {
+        "grado": "C93200",
+        "propiedad": "Bronce al estaño con plomo. Buen comportamiento en deslizamiento y buena maquinabilidad.",
+        "uso": "Bujes, cojinetes y arandelas de empuje."
+      },
+      {
+        "grado": "C95400",
+        "propiedad": "Bronce al aluminio con alta resistencia mecánica y al desgaste.",
+        "uso": "Engranes y bujes sometidos a cargas elevadas."
+      },
+      {
+        "grado": "C51000",
+        "propiedad": "Bronce fosforoso. Buena respuesta a la flexión repetida.",
+        "uso": "Resortes, contactos y elementos elásticos."
+      }
+    ],
+    "considerar": "Para un buje, indica las revoluciones por minuto, la carga y cómo se lubrica.",
+    "imagen": null
+  },
+  {
+    "id": "laton",
+    "nombre": "Latón",
+    "descripcion": "Las aleaciones de cobre y zinc se eligen según el proceso, el medio de trabajo y los requisitos de composición.",
+    "norma": "UNS",
+    "grados": [
+      {
+        "grado": "C36000",
+        "propiedad": "Latón de corte libre con plomo. Facilita el torneado de detalles pequeños.",
+        "uso": "Tuercas, insertos roscados y conectores."
+      },
+      {
+        "grado": "C46400",
+        "propiedad": "Latón naval con estaño para mejorar la resistencia a la corrosión en medios marinos.",
+        "uso": "Herrajes marinos y componentes de válvulas."
+      }
+    ],
+    "considerar": "Indica el fluido, la rosca, la cara de sello y cualquier restricción de plomo.",
+    "imagen": null
+  },
+  {
+    "id": "aluminio",
+    "nombre": "Aluminio",
+    "descripcion": "El número identifica la aleación. Un sufijo como T6 especifica la condición de tratamiento térmico.",
+    "norma": "AA",
+    "grados": [
+      {
+        "grado": "6061-T6",
+        "propiedad": "Buena relación resistencia-peso y buena maquinabilidad. La soldadura puede reducir la resistencia local.",
+        "uso": "Adaptadores, soportes y cuerpos mecanizados."
+      },
+      {
+        "grado": "6063",
+        "propiedad": "Buena extrusión y acabado superficial. Apto para anodizado decorativo.",
+        "uso": "Perfiles, tubos y componentes visibles."
+      }
+    ],
+    "considerar": "Aclara qué dimensiones deben cumplirse después del anodizado.",
+    "imagen": null
+  },
+  {
+    "id": "fundicion",
+    "nombre": "Fierro vaciado",
+    "descripcion": "En la fundición gris el grafito forma láminas. En la nodular forma esferas que permiten mayor deformación antes de romperse.",
+    "norma": "Fundición gris y nodular",
+    "grados": [
+      {
+        "grado": "Gris · G2",
+        "propiedad": "Grado comercial de fundición gris con buena amortiguación de vibraciones.",
+        "uso": "Bases de máquina, poleas y alojamientos."
+      },
+      {
+        "grado": "Nodular · 65-45-12",
+        "propiedad": "Fundición dúctil de mayor elongación que la gris. Designación ASTM A536.",
+        "uso": "Cuerpos de válvula, soportes y cubos."
+      },
+      {
+        "grado": "Nodular · 80-55-06",
+        "propiedad": "Mayor resistencia mínima a la tensión y menor elongación mínima que 65-45-12.",
+        "uso": "Engranes y componentes de transmisión."
+      }
+    ],
+    "considerar": "Para reparar una polea, muestra el cubo, el alojamiento y la zona dañada.",
+    "imagen": null
+  },
+  {
+    "id": "plasticos",
+    "nombre": "Plásticos de ingeniería",
+    "descripcion": "El nylon y el acetal son alternativas para reducir peso o evitar el contacto entre dos superficies metálicas.",
+    "norma": "Poliamidas y acetales",
+    "grados": [
+      {
+        "grado": "PA6 · Nylon 6",
+        "propiedad": "Buena resistencia al desgaste. La humedad puede cambiar su tamaño.",
+        "uso": "Guías, poleas y rodillos."
+      },
+      {
+        "grado": "PA66 · Nylon 66",
+        "propiedad": "Poliamida rígida y resistente al desgaste. También absorbe humedad.",
+        "uso": "Engranes, casquillos y separadores."
+      },
+      {
+        "grado": "POM-C · Acetal",
+        "propiedad": "Copolímero de baja absorción de agua y buena estabilidad dimensional.",
+        "uso": "Guías de precisión, bujes y rodillos."
+      },
+      {
+        "grado": "POM-H · Acetal",
+        "propiedad": "Homopolímero de alta rigidez y baja absorción de humedad.",
+        "uso": "Engranes pequeños y piezas con ajuste preciso."
+      }
+    ],
+    "considerar": "Si el plano indica Nylamid o Delrin, comparte la referencia completa, la temperatura y la holgura.",
+    "imagen": null
+  }
+]
